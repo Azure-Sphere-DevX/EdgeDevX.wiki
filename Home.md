@@ -1,4 +1,4 @@
 Welcome to the DesktopDevX wiki!
 
 
-[See DesktopDevX examples on Linux](https://github.com/Azure-Sphere-DevX/DesktopDevX.Example/blob/master/README.md)
+For information on getting started with DesktopDevX and AzureSphereRemoteX refer to the [project wiki](https://github.com/Azure-Sphere-DevX/DesktopDevX.Examples/wiki)
